@@ -1,0 +1,17 @@
+nav{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 25px 10px 10px 25px;
+    justify-content: space-around;
+    border: 1px dashed grey;
+    margin: 10px;
+    color: whitesmoke;
+}
+a{
+    color: black;
+}
+a:hover{
+    color: grey;
+    transform:scale(1.5,1.5)
+}
